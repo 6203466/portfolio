@@ -11,7 +11,7 @@ export const profile = {
   originalLabel: 'A SUBHASH ORIGINAL', role: 'Full-Stack Developer',
   tagline: ['Full-Stack Developer', 'React', 'Node.js'],
   intro: 'A B.Tech Computer Science student and full-stack developer building responsive, interactive web applications with HTML, CSS, JavaScript and React.',
-  location: 'Bhubaneswar, Odisha', mailto: 'subhashkumar836025@gmail.com',
+  location: 'Bhubaneswar, Odisha', mailto: 'subhashkumar836025@gmail.com', email: 'subhashkumar836025@gmail.com',
   links: { linkedin: 'https://www.linkedin.com/in/subhash-kumar-6b11b3294', github: 'https://github.com/6203466' },
   resumePdf: 'assets/Subhash_Kumar_Resume.pdf',
   portrait: { src: 'assets/portrait-720.webp', srcSet: 'assets/portrait-420.webp 420w, assets/portrait-720.webp 720w, assets/portrait-1100.webp 1100w', alt: 'Subhash Kumar' },
