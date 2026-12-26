@@ -1,6 +1,6 @@
 # Subhash: The Series
 
-Design and code based on https://github.com/Sushmitadasari/Portfolio_series by Sushmita Dasari.
+Design and code based on https://github.com/Sushmitadasari/Portfolio_series by Subhash kumar.
 
     npm install
     npm run dev
